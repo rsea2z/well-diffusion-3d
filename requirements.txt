@@ -1,0 +1,7 @@
+# Reference environment, Python 3.10
+numpy==2.1.2
+scipy==1.15.3
+einops==0.8.2
+torch==2.7.0
+gstools==1.6.1
+pandas==2.2.3
